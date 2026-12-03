@@ -160,6 +160,20 @@ article:first-of-type h3 {
     display: block;
 }
 
+.proyecto article:first-of-type h3:nth-child(3) a {
+    color: dimgrey;
+}
+
+.proyecto article:first-of-type h3:nth-child(3) a:hover {
+    color: rgb(224, 222, 222);
+}
+
+.proyecto > h3 {
+    font-weight: normal;
+    background-color: rgb(235, 235, 235);
+    display: inline-block;
+    padding: 4px 10px;
+}
 
 /* ===== MÓVIL (siempre al final) ===== */
 @media (max-width: 700px) {
