@@ -6,13 +6,13 @@ body {
 
 a {
     text-decoration: none;
-    color: rgb(187, 189, 189);
+    color: rgb(66, 67, 67);
 }
 
 h3 {
     margin: 16px 0;
     font-size: 16px;
-    color: dimgrey;
+    color: rgb(137, 136, 136);
 }
 
 h3 a:hover {
@@ -33,25 +33,19 @@ article:first-of-type h3 {
 body.meta {
     margin: 0;
     min-height: 100dvh;
-    background-image: url("img/plantitas.webp");
+    background-image: url("img/cartonsolo1.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
 }
 
-.meta nav {
-    display: flex;
-    gap: 40px;
-    padding: 8px; 
-
-}
 
 .meta a {
-    color: white;
+    color: rgb(137, 136, 136);
 }
 
 .meta h3 {
-    color: white;
+    color: rgb(137, 136, 136);
 }
 
 .meta h3 a:hover {
@@ -93,6 +87,14 @@ body.bio {
     display: block;
 }
 
+.index article:first-of-type a {
+    color: rgb(187, 189, 189);
+}
+
+.index article:first-of-type a:hover {
+    color: rgb(224, 222, 222);
+}
+
 /* ===== BIO ===== */
 .bio p {
     grid-column: 3;
@@ -108,6 +110,14 @@ body.bio {
 
 .bio p a:hover {
     background-color: darkgrey;
+}
+
+.bio article:first-of-type a {
+    color: rgb(187, 189, 189);
+}
+
+.bio article:first-of-type a:hover {
+    color: rgb(224, 222, 222);
 }
 
 /* ===== PÁGINAS DE PROYECTO ===== */
@@ -160,11 +170,14 @@ article:first-of-type h3 {
     display: block;
 }
 
-.proyecto article:first-of-type h3:nth-child(3) a {
-    color: dimgrey;
+.proyecto article:first-of-type a {
+    color: rgb(187, 189, 189);
+}
+.proyecto article:first-of-type h3:nth-child(2) a {
+    color: rgb(137, 136, 136);
 }
 
-.proyecto article:first-of-type h3:nth-child(3) a:hover {
+.proyecto article:first-of-type h3:nth-child(2) a:hover {
     color: rgb(224, 222, 222);
 }
 
@@ -259,6 +272,18 @@ article:first-of-type h3 {
     padding: 4px 10px;
     font-size: 16px;
     font-weight: normal;
+}
+
+nav,
+article:first-of-type {
+    justify-content: flex-start;
+    gap: 24px;
+    padding: 8px 24px;
+}
+
+nav h3,
+article:first-of-type h3 {
+    margin-right: 0;
 }
 
 @media (max-width: 700px) {
