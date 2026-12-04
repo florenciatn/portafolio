@@ -144,7 +144,7 @@ article:first-of-type h3 {
 
 .proyecto > img {
     width: 100%;
-    max-width: 900px;
+    max-width: none;
     height: auto;
     display: block;
 }
