@@ -200,6 +200,11 @@ article:first-of-type h3 {
         height: auto;
     }
 
+    body.meta {
+        background-size: auto 130%;
+        background-position: center;
+    }
+    
     body.index,
     body.bio {
         grid-template-columns: 1fr;
