@@ -214,6 +214,7 @@ article:first-of-type h3 {
     .bio p {
         grid-column: 1 / -1;
             margin-top: 16px;
+            margin: 16px 4px 0;
     }
 
     .bio p:last-of-type {
